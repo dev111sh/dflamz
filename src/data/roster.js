@@ -448,6 +448,27 @@ export const ROSTER = [
   //   tags: ['Multi Genre', 'R&B', 'Hip-Hop', 'Dancehall', 'House', 'UK Garage'],
   //   profile: true,
   // },
+
+  {
+    slug: 'jonai',
+    name: 'DJ Jonai The Unmatched',
+    img: 'djjonai',
+    mono: 'JN',
+    role: 'Hip-Hop · R&B · Afrobeats · Amapiano',
+    tags: [
+      'Hip-Hop',
+      'R&B',
+      'Afrobeats',
+      'Amapiano',
+      'Old School',
+      'House',
+      'Afro House',
+      'Pop',
+      'Soul',
+    ],
+    profile: true,
+  },
+
   {
     slug: 'ambra',
     name: 'Ambra Andela',
@@ -704,25 +725,7 @@ export const ROSTER = [
     tags: ['Open Format', 'Multi Genre'],
     profile: true,
   },
-  {
-    slug: 'jonai',
-    name: 'DJ Jonai The Unmatched',
-    img: 'djjonai',
-    mono: 'JN',
-    role: 'Hip-Hop · R&B · Afrobeats · Amapiano',
-    tags: [
-      'Hip-Hop',
-      'R&B',
-      'Afrobeats',
-      'Amapiano',
-      'Old School',
-      'House',
-      'Afro House',
-      'Pop',
-      'Soul',
-    ],
-    profile: true,
-  },
+  
   {
     slug: 'kaka',
     name: 'Kaka',
