@@ -90,7 +90,7 @@ export const PROJECTS = [
     year: '2014',
     location: 'Nationwide, Nigeria',
     img: 'pjMavin',
-    gallery: ['pjMavin', 'pjDJMavin'],
+    gallery: ['pjReekadoBanksFlammzy', 'pjMavinFlammzy', 'pjDJMavin'],
     layout: 'gallery',
     tags: ['Music Promotion', 'Distribution', 'Radio'],
     summary:
@@ -115,6 +115,7 @@ export const PROJECTS = [
     location: 'Lagos and international',
     img: 'pjVuligateFlyer',
     gallery: [
+      'pjReekadoBanksFlammzy',
       'pjVuligateRadio',
       'pjVuligateStage',
       'pjVuligateClub',
@@ -122,6 +123,8 @@ export const PROJECTS = [
       'pjIntlJobeLeicester',
       'pjIntlJobeCity105',
       'pjIntlWondaArtwork',
+      'pjJobeLondonFLammzy',
+      'pjNtoshGaziFlammzy',
     ],
     layout: 'gallery',
     tags: ['International', 'Touring', 'Media'],

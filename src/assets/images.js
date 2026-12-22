@@ -75,8 +75,10 @@ import pjBpmShawn from "./projects/bpm-festival-djshawn.jpg";
 import pjKissAcademy from "./projects/kiss-dj-academy.jpg";
 import pjKissAcademyFlammzy from "./projects/kiss-academy-flammzy.jpg";
 import pjKissAcademyStudio from "./projects/kiss-academy-studio.jpg";
-import pjMavin from "./projects/mavin-campaign.jpg";
-import pjDJMavin from "./projects/donjazzy-mavin.jpg";
+import pjMavin from "./projects/mavin-campaign-enhanced.webp";
+import pjDJMavin from "./projects/donjazzy-mavin-enhanced.webp";
+import pjMavinFlammzy from "./projects/Flammzy-Mavin.png";
+import pjReekadoBanksFlammzy from "./projects/Reekado-Banks-Flammzy.jpeg";
 import pjRaveAward from "./projects/rave-tv-award.jpg";
 import pjBeachHouse from "./projects/beach-house.jpg";
 import pjRadioRun from "./projects/radio-run.jpg";
@@ -90,6 +92,8 @@ import pjVuligateRadio from "./projects/vuligate-radio.jpg";
 import pjVuligateStage from "./projects/vuligate-stage.jpg";
 import pjVuligateClub from "./projects/vuligate-club.jpg";
 import pjVuligateStreet from "./projects/vuligate-street.jpg";
+import pjJobeLondonFLammzy from "./projects/jobe-London-flammzy.jpeg";
+import pjNtoshGaziFlammzy from "./projects/ntosh-gazi-flammzy.jpeg";
 import evNigerianCorner from "./events/ev-nigerian-corner.jpg";
 import evNovaTurkishNight from "./events/ev-nova-turkish-night.jpg";
 import evVibelabForest from "./events/ev-vibelab-forest.jpg";
@@ -123,4 +127,4 @@ import djnesha from "./djnesha.jpg"
 import evGoGagaFest from "./events/evGoGagaFest.jpeg";
 import evFloatingClub from "./events/Floating-club-Nov-28-VENMAK.jpeg";
 
-export const IMAGES = { pjEasterLondon, evGlobalSoundLondon, evGlobalSoundTourFriSat, evShawnUkTour, evLondonToLagos, evKissEurope, evKissTimaya, pjGlobalSound, flammzy, flammzy2, tonik, famzy, scan, shawn, logo, six7even, simss, dyslex, maloney, blaa, maff, miky, jd, shardz, lemmy, yilmaz, versatile, shumzy, homdiggy, geshgroove, femzey, play, kiss, xray, karlos, gaga, mazemxtreme, leezyace, real, lazer, pricha, tumz, bluecrystal, necterr, nikky, tai, dlite, toyor, nekkadex, ambra, dayo, salty, donlon, jimi, timz, rlYegede, rlHappyBirthday, hsAfterDark, hsAllWhiteParty, pjBpm, pjBpmShawn, pjKissAcademy, pjKissAcademyFlammzy, pjKissAcademyStudio, pjMavin, pjDJMavin, pjRaveAward, pjBeachHouse, pjRadioRun, pjUkTour, pjIntlJobeDubai, pjIntlJobeLeicester, pjIntlJobeCity105, pjIntlWondaArtwork, pjVuligateFlyer, pjVuligateRadio, pjVuligateStage, pjVuligateClub, pjVuligateStreet, evNigerianCorner, jekyl, evNovaTurkishNight, evVibelabForest, evNhcDecks, evNhcCrowd, evSaturdayNostalgia, evOcean11Independence, evOcean11Independence1, evOcean11Independence2, evSoFunked, miamilee, rainbow, moniz, xiano, dino, dash, kaka, venmak, isles, amenpiano, lutz, shellings, shhanniie, evRakkasTurkishNight, djpro, djshizzy, dindu, djpower, djrizz, evGlobalSoundIpswich, afrobeatsPlugShow, ulazi, djfuntastic, evShellingsPlugShow, djspoeki, djsherin, djrohix, djjonai, evJungleFever, evNextDjStar, djnesha, evGoGagaFest, evFloatingClub };
+export const IMAGES = { pjEasterLondon, evGlobalSoundLondon, evGlobalSoundTourFriSat, evShawnUkTour, evLondonToLagos, evKissEurope, evKissTimaya, pjGlobalSound, flammzy, flammzy2, tonik, famzy, scan, shawn, logo, six7even, simss, dyslex, maloney, blaa, maff, miky, jd, shardz, lemmy, yilmaz, versatile, shumzy, homdiggy, geshgroove, femzey, play, kiss, xray, karlos, gaga, mazemxtreme, leezyace, real, lazer, pricha, tumz, bluecrystal, necterr, nikky, tai, dlite, toyor, nekkadex, ambra, dayo, salty, donlon, jimi, timz, rlYegede, rlHappyBirthday, hsAfterDark, hsAllWhiteParty, pjBpm, pjBpmShawn, pjKissAcademy, pjKissAcademyFlammzy, pjKissAcademyStudio, pjMavin, pjDJMavin, pjRaveAward, pjBeachHouse, pjRadioRun, pjUkTour, pjIntlJobeDubai, pjIntlJobeLeicester, pjIntlJobeCity105, pjIntlWondaArtwork, pjVuligateFlyer, pjVuligateRadio, pjVuligateStage, pjVuligateClub, pjVuligateStreet, evNigerianCorner, jekyl, evNovaTurkishNight, evVibelabForest, evNhcDecks, evNhcCrowd, evSaturdayNostalgia, evOcean11Independence, evOcean11Independence1, evOcean11Independence2, evSoFunked, miamilee, rainbow, moniz, xiano, dino, dash, kaka, venmak, isles, amenpiano, lutz, shellings, shhanniie, evRakkasTurkishNight, djpro, djshizzy, dindu, djpower, djrizz, evGlobalSoundIpswich, afrobeatsPlugShow, ulazi, djfuntastic, evShellingsPlugShow, djspoeki, djsherin, djrohix, djjonai, evJungleFever, evNextDjStar, djnesha, evGoGagaFest, evFloatingClub, pjMavinFlammzy, pjReekadoBanksFlammzy, pjNtoshGaziFlammzy, pjJobeLondonFLammzy };
