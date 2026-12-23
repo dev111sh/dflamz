@@ -528,7 +528,7 @@ export const EVENTS = [
     description:
       'SCANDAMILE MERCURY PRESENTS - PARTEE ANIMALZ JUNGLE FEVER. Deep in the wild, something is stirring. Answer the call. Leave the ordinary behind and step into a night where instinct takes over and rhythm runs free. A gathering of untamed energy, wild creatures and nocturnal spirits. No rules, just pure animal instinct. The jungle is calling. Will you answer? Secure your place in the wild. RSVP NOW.',
     price: null,
-    ticketUrl: 'https://junglefever2026.netlify.app', // '/rsvp/jungle-fever-2026/', // swap for https://junglefever.dflamz.com once the domain is live
+    // ticketUrl: 'https://junglefever2026.netlify.app', // '/rsvp/jungle-fever-2026/', // swap for https://junglefever.dflamz.com once the domain is live
     ctaLabel: 'RSVP',
     sponsored: false,
   },
