@@ -575,7 +575,47 @@ export const EVENTS = [
     ctaLabel: 'Enquiries & Reservations',
     sponsored: false,
   },
-
+  {
+    slug: 'jafix-the-first-rave',
+    title: "The First Rave: New Year's Day Special",
+    date: '2027-01-01',
+    time: '8:00 PM',
+    venue: 'Jafix Restaurant & Lounge, 40–42 Norwich Road',
+    city: 'Ipswich, UK',
+    dj: 'flammzy',
+    img: 'evJafixFirstRave',
+    gallery: [],
+    lineup: [],
+    tags: ['Afrobeats', 'Amapiano', 'R&B', 'Dancehall', 'Ipswich'],
+    blurb:
+      "Fire DJ Flammzy closes out the year's first night at Jafix in Ipswich, with Global Sound from 8PM to 3:30AM on New Year's Day.",
+    description:
+      "The First Rave, a New Year's Day special at Jafix Restaurant & Lounge, 40–42 Norwich Road, Ipswich IP1 2NJ. Friday 1 January 2027, 8PM to 3:30AM. Music policy by DJ Fire Flammzy (Global Sound): Afrobeats, Amapiano, R&B and Dancehall. Table bookings: 07777 347553.",
+    price: null,
+    ticketUrl: 'tel:+447777347553',
+    ctaLabel: 'Book a Table',
+    sponsored: false,
+  },
+  {
+    slug: 'global-sound-nye-2026',
+    title: "Global Sound: New Year's Eve",
+    date: '2026-12-31',
+    time: '9:00 PM',
+    venue: 'Tottenham Court Road',
+    city: 'London, UK',
+    dj: 'flammzy',
+    img: 'evGlobalSoundNye',
+    gallery: [],
+    lineup: [],
+    tags: ['Global Sound', 'Nightlife', "New Year's Eve", '18+'],
+    blurb:
+      "Global Sound rings in New Year's Eve in London with Fire DJ, 9PM to 4AM on Tottenham Court Road.",
+    description:
+      "Global Sound presents New Year's Eve with Fire DJ on Thursday 31 December 2026, 9PM to 4AM, on Tottenham Court Road, London. One DJ, one continuous journey through global music. Rated 18.",
+    price: null,
+    ticketUrl: null,
+    sponsored: false,
+  },
 ];
 
 /* Filter labels for the Events page */

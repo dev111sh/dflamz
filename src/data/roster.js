@@ -439,6 +439,15 @@ export const ROSTER = [
     ],
     profile: true,
   },
+  {
+    slug: 'moqe',
+    name: 'MOQE',
+    img: 'moqe',
+    mono: 'MQ',
+    role: 'Afrobeats · Gqom · Amapiano · Dancehall · Hip-Hop',
+    tags: ['Afrobeats', 'Gqom', 'Amapiano', 'Dancehall', 'Hip-Hop'],
+    profile: true,
+  },
   // {
   //   slug: 'rizz',
   //   name: 'DJ Rizz',
@@ -600,14 +609,7 @@ export const ROSTER = [
     img: 'dlite',
     mono: 'DL',
     role: 'DJ & MC · Old School · Afrobeats',
-    tags: [
-      'Old School',
-      'Hiphop',
-      'R&B',
-      'Afrobeats',
-      'Amapiano',
-      'Dancehall',
-    ],
+    tags: ['Old School', 'Hiphop', 'R&B', 'Afrobeats', 'Amapiano', 'Dancehall'],
     profile: true,
   },
   {
@@ -725,7 +727,7 @@ export const ROSTER = [
     tags: ['Open Format', 'Multi Genre'],
     profile: true,
   },
-  
+
   {
     slug: 'kaka',
     name: 'Kaka',
@@ -808,14 +810,7 @@ export const PROFILES = {
     handle: '@deejayshawn_',
     ig: 'https://instagram.com/deejayshawn_',
     based: 'Lagos, Nigeria',
-    tags: [
-      'Afrobeats',
-      'Amapiano',
-      'Deep House',
-      'Dancehall',
-      'Hiphop',
-      'EDM',
-    ],
+    tags: ['Afrobeats', 'Amapiano', 'Deep House', 'Dancehall', 'Hiphop', 'EDM'],
     bio: 'An international DJ from Lagos who came up through radio and residencies and now runs floors from Ikoyi to Nairobi.',
     long: "DJ Shawn started on the decks in 2012, joining D'Flamz and landing residencies at Lagos spots like W Bar in Ikoyi and a slot on Rhythm 93.7 FM. He plays the city's premier nightlife rooms, from Obi's House to Lulu Beach, and has taken the brand on the road with African club tours through Nairobi and dates in the UK. Across Afrobeats, Amapiano, deep house, dancehall, Hiphop and Pop, he covers whatever a night demands.",
     highlights: [
@@ -1179,14 +1174,7 @@ export const PROFILES = {
     handle: '@djgaga01',
     ig: 'https://instagram.com/djgaga01',
     based: 'Lagos, Nigeria',
-    tags: [
-      'Afrobeats',
-      'Hiphop',
-      'Amapiano',
-      'R&B',
-      'Dancehall',
-      'Street Pop',
-    ],
+    tags: ['Afrobeats', 'Hiphop', 'Amapiano', 'R&B', 'Dancehall', 'Street Pop'],
     bio: 'A high energy Nigerian DJ moving across Afrobeats, Amapiano, Hiphop, R&B, Dancehall and Street Pop.',
     long: 'DJ Gaga has years of experience playing to genuinely mixed audiences, from clubs and concerts to weddings, corporate events and private parties. The approach leans on crowd reading and keeping the energy from dipping, with mixes that move between Afrobeats, Amapiano, Hiphop, R&B, Dancehall and Street Pop without losing the room. Booked for the nights that need to stay alive from the first record to the last.',
     highlights: [
@@ -1807,9 +1795,7 @@ export const PROFILES = {
     tags: ['Afrobeats', 'House', 'Reggae', 'Dancehall', 'Hiphop', 'R&B'],
     bio: 'A DJ moving between Afrobeats, house, reggae and dancehall, with Hiphop and R&B rounding out the selection.',
     long: 'DJ Xiano plays Afrobeats and house alongside reggae and dancehall, with Hiphop and R&B filling out the rest of the range. It is a selection built for rooms that want to move between the Caribbean and West African ends of a night without a hard break in between, and the breadth means he can follow a crowd rather than commit to a single lane from the first record.',
-    highlights: [
-      ['Sound', 'Afrobeats, House, Reggae, Dancehall, Hiphop, R&B'],
-    ],
+    highlights: [['Sound', 'Afrobeats, House, Reggae, Dancehall, Hiphop, R&B']],
   },
 
   dino: {
@@ -2316,6 +2302,25 @@ export const PROFILES = {
       ['Brands', "MTN · Zenith Bank · ValueJet · Ballantine's"],
       ['Sound', 'Afrobeats, Amapiano, Afrohouse, Hiphop'],
       ['Based', 'Lagos, Nigeria'],
+    ],
+  },
+
+  moqe: {
+    name: 'MOQE',
+    img: 'moqe',
+    gallery: ['moqe'],
+    role: 'DJ · Urban, Afrobeats, Amapiano & Dancehall',
+    handle: '@djmoqe',
+    ig: 'https://instagram.com/djmoqe',
+    mix: 'https://youtu.be/ZqPyZQe36yk',
+    based: 'Amsterdam, Netherlands',
+    tags: ['Afrobeats', 'Gqom', 'Amapiano', 'Dancehall', 'Hip-Hop', 'Urban'],
+    bio: 'An Amsterdam-based DJ with over a decade behind the decks, blending Urban, Afrobeats, Amapiano and Dancehall into energetic sets.',
+    long: 'MOQE is an Amsterdam-based DJ with over a decade of experience. His sets blend Urban, Afrobeats, Amapiano, Dancehall and global club sounds, built to connect with any crowd. He has performed at clubs, festivals and international events, with the goal of creating unforgettable moments through music.',
+    highlights: [
+      ['Experience', '10+ years'],
+      ['Sound', 'Urban, Afrobeats, Amapiano, Dancehall, Gqom'],
+      ['Based', 'Amsterdam, Netherlands'],
     ],
   },
 

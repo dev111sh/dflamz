@@ -35,7 +35,7 @@
     role: "DJ & Radio Host · Afrobeats Culture Amplifier", handle: "@VibemasterJD", ig: "https://instagram.com/vibemasterjd",
     ext: "https://vibemasterjd.com", apple: "https://music.apple.com/us/artist/vibemaster-jd/1679045180",
     based: "Boston, USA", tags: ["Afrobeats", "Dancehall", "Reggae", "Soul", "Hiphop"],
-    bio: "Boston based world-music DJ and radio host who treats every set like a passport stamp, pulling from Afrobeats, Dancehall, Reggae, Soul and Hiphop without hesitation.",
+    bio: "Boston based world music DJ and radio host who treats every set like a passport stamp, pulling from Afrobeats, Dancehall, Reggae, Soul and Hiphop without hesitation.",
     long: "Vibemaster JD runs Afrobeat In The Morning on 87.7 FM Boston and has built a following that crosses genre lines and borders. His recorded output links him to the wider D'Flamz circle: GSS Riddim features him alongside DJ Flammzy and DJ M.A.F., and the Afro EDM remix of This Year brought in DysleX for a cross-continental collaboration. Through Vibemaster Entertainment and Bolon Music Group, JD carries the sound to audiences across the United States and continues to push Afrobeats culture into new rooms.",
     highlights: [["Radio", "87.7 FM Boston"], ["Show", "Afrobeat In The Morning"], ["Release", "GSS Riddim (w/ DJ Flammzy & DJ M.A.F.)"], ["Remix", "This Year (Afro EDM) feat. DysleX"]],
   },
