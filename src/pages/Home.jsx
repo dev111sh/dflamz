@@ -46,7 +46,7 @@ export default function Home() {
           <Reveal className="hero__c">
             <img src={dflamzBrand} alt="D'Flamz" className="hero__logo" />
             <Eyebrow n="★">Africa's Premier DJ Management Crew</Eyebrow>
-            <p className="hero__s">The most dynamic DJ booking, management,and entertainment company, giving global recognition, building careers and delivering world-class DJ services across venues, festivals and residencies.</p>
+            <p className="hero__s">The most dynamic DJ booking, management,and entertainment company, giving global recognition, building careers and delivering worldclass DJ services across venues, festivals and residencies.</p>
             <div className="row-btns">
               <Btn lg onClick={() => navigate("/contact")}>Book a DJ</Btn>
               <Btn kind="outline" lg onClick={() => navigate("/projects")}>View Projects</Btn>

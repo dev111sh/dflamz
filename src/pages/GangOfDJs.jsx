@@ -18,7 +18,7 @@ export default function GangOfDJs() {
         <Reveal>
           <Eyebrow n="The Crew"> </Eyebrow>
           <img src={gangLogo} alt="Gang of DJs" className="phead__logo" style={{ maxWidth: 420, width: "100%", height: "auto" }} />
-          <p className="pintro">Award-winning resident DJs plus a vetted extended network, the right sound for every room, every crowd, every city.</p>
+          <p className="pintro">award winning resident DJs plus a vetted extended network, the right sound for every room, every crowd, every city.</p>
         </Reveal>
       </section>
 
