@@ -26,7 +26,7 @@ export const CLIENTS = [
   { name: 'Jaks Mayfair', logo: 'jaks-mayfair.png' },
   { name: 'Mainland Block Party', logo: 'mainland-block-party.png' },
   { name: 'Northcote Records', logo: 'northcote-records-logo.jpg' },
-  { name: 'Old Street Records', logo: 'old-street-records.png' },
+  { name: 'Old Street Records', logo: 'old street-records.png' },
   { name: 'Rave TV', logo: 'rave-tv.png' },
   { name: 'Redbox', logo: 'redbox.jpg' },
   { name: 'Rita Lori', logo: 'rita-lori.png' },
@@ -198,7 +198,7 @@ export const ALLIES = [
     tier: 'founding',
     blurb:
       "A Lagos hospitality brand with multiple outlets across the city — D'Flamz supplies the sound across its floors.",
-    long: "Bheerhugz Café is a Lagos hospitality brand with multiple outlets across the city and a crowd that turns up for the room as much as the menu. D'Flamz has supplied the sound across its floors, which is the kind of multi-outlet booking that tests whether a roster can hold a consistent standard across several venues on the same night.",
+    long: "Bheerhugz Café is a Lagos hospitality brand with multiple outlets across the city and a crowd that turns up for the room as much as the menu. D'Flamz has supplied the sound across its floors, which is the kind of multi outlet booking that tests whether a roster can hold a consistent standard across several venues on the same night.",
     instagram: 'https://instagram.com/bheerhugzcafe',
     website: null,
     gallery: [],
@@ -230,7 +230,7 @@ export const ALLIES = [
     tier: 'founding',
     blurb:
       'An events company building and running nightlife concepts across London, holding a residency at Egnite Lounge in Chingford.',
-    long: "The Haus London is an events company that builds and runs nightlife concepts across the city, from day parties and themed club nights to one-off collaborations. Each concept is developed with its own identity, audience and atmosphere rather than being run as a single recurring brand, and the company handles the full chain from concept and branding through promotion, entertainment programming and delivery on the night. It holds a residency at Egnite Lounge in Chingford, which gives its concepts a consistent home, while a multi-venue model lets it move the experience elsewhere. For D'Flamz it is a route into London rooms through a partner who already owns the audience and the venue relationships.",
+    long: "The Haus London is an events company that builds and runs nightlife concepts across the city, from day parties and themed club nights to one-off collaborations. Each concept is developed with its own identity, audience and atmosphere rather than being run as a single recurring brand, and the company handles the full chain from concept and branding through promotion, entertainment programming and delivery on the night. It holds a residency at Egnite Lounge in Chingford, which gives its concepts a consistent home, while a multi venue model lets it move the experience elsewhere. For D'Flamz it is a route into London rooms through a partner who already owns the audience and the venue relationships.",
     instagram: 'https://instagram.com/thehaus.ldn',
     website: null,
     gallery: [],
@@ -370,8 +370,8 @@ export const ALLIES = [
   //   category: 'Water Activities',
   //   tier: 'founding',
   //   blurb:
-  //     'A Lagos provider of luxury water-based activities, with jet skis, boats and experiences built on adventure, safety and style.',
-  //   long: "Laygos Watercrafts offers a fleet of modern jet skis, elegant boats and more for water-based activities around Lagos. The brand focuses on experiences that blend adventure, safety and style, from private hires to group outings. For D'Flamz, it is a partner for guests who want the day as well as the night.",
+  //     'A Lagos provider of luxury water based activities, with jet skis, boats and experiences built on adventure, safety and style.',
+  //   long: "Laygos Watercrafts offers a fleet of modern jet skis, elegant boats and more for water based activities around Lagos. The brand focuses on experiences that blend adventure, safety and style, from private hires to group outings. For D'Flamz, it is a partner for guests who want the day as well as the night.",
   //   instagram: 'https://instagram.com/laygoswatercrafts',
   //   website: 'https://www.laygoswatercrafts.com',
   //   gallery: [],

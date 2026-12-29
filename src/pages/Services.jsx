@@ -10,12 +10,12 @@ export default function Services() {
     <>
       <Helmet>
         <title>Our Services | D'Flamz Nation</title>
-        <meta name="description" content="DJ bookings, residencies, event production and DJ training. D'Flamz Nation delivers fire at every level, from single-night bookings to full event production." />
+        <meta name="description" content="DJ bookings, residencies, event production and DJ training. D'Flamz Nation delivers fire at every level, from singlenight bookings to full event production." />
       </Helmet>
       <PageHead
         n="Our Services"
         title={<>What <span>We Do</span></>}
-        intro="From single-night bookings to long-term residencies, DJ training to full event production, D'Flamz Nation delivers fire at every level."
+        intro="From single night bookings to longterm residencies, DJ training to full event production, D'Flamz Nation delivers fire at every level."
       />
 
       <section className="section">

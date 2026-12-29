@@ -24,14 +24,14 @@ export const PROJECTS = [
     img: 'pjUkTour',
     gallery: ['evGlobalSoundIpswich', 'pjEasterLondon'],
     layout: 'gallery',
-    tags: ['Flagship Brand', 'Nightlife', 'Multi-Genre'],
+    tags: ['Flagship Brand', 'Nightlife', 'Multi Genre'],
     summary:
       "Our flagship event brand, born in Mayfair and built around a single DJ taking a room through the world's music in one continuous set.",
-    body: 'Global Sound Tour started in the heart of Mayfair as an exclusive nightlife concept and has grown into a recognised music experience. Where most DJ events split the night between several selectors, Global Sound runs on one carefully curated journey: Afrobeats, Amapiano, House, Hip-Hop, R&B, Dancehall, UK Garage, Bashment, Soca, Reggae, Latin, old school classics and global anthems, sequenced to pull a mixed crowd onto the same dancefloor. The draw is the programming. Seamless transitions, musical storytelling and constant crowd reading keep the room engaged from the first record to the last, and the brand continues to grow around audiences who care about exceptional DJing and genuine musical range.',
+    body: 'Global Sound Tour started in the heart of Mayfair as an exclusive nightlife concept and has grown into a recognised music experience. Where most DJ events split the night between several selectors, Global Sound runs on one carefully curated journey: Afrobeats, Amapiano, House, Hiphop, R&B, Dancehall, UK Garage, Bashment, Soca, Reggae, Latin, old school classics and global anthems, sequenced to pull a mixed crowd onto the same dancefloor. The draw is the programming. Seamless transitions, musical storytelling and constant crowd reading keep the room engaged from the first record to the last, and the brand continues to grow around audiences who care about exceptional DJing and genuine musical range.',
     highlights: [
       'Originated in Mayfair, Central London',
       "D'Flamz flagship entertainment brand",
-      'A single curated multi-genre journey per event',
+      'A single curated multi genre journey per event',
       'Premium nightlife experience built on music selection and crowd engagement',
     ],
     /* No figures stated in the copy — stats strip is omitted on the detail page. */
@@ -49,12 +49,12 @@ export const PROJECTS = [
     tags: ['Festival', 'Beach', '10+ DJs'],
     summary:
       "One of Lagos' largest beach music experiences, run in partnership with Wave Beach and Wakanow. Seventeen hours, more than ten DJs, thousands in attendance.",
-    body: "D'Flamz partnered with Wave Beach and Wakanow to build BPM, a beachfront festival that ran from noon straight through to five the following morning. More than ten DJs took turns across Afrobeats, Amapiano, House, Hip-Hop, old school and global sounds, giving the crowd a genuinely multi-genre day and night rather than a single lane. It pulled thousands of music lovers to the beach and stands as one of our largest production undertakings to date.",
+    body: "D'Flamz partnered with Wave Beach and Wakanow to build BPM, a beachfront festival that ran from noon straight through to five the following morning. More than ten DJs took turns across Afrobeats, Amapiano, House, Hiphop, old school and global sounds, giving the crowd a genuinely multi genre day and night rather than a single lane. It pulled thousands of music lovers to the beach and stands as one of our largest production undertakings to date.",
     highlights: [
       'Partnership with Wave Beach and Wakanow',
       'More than 10 professional DJs',
       '17 hours of continuous music',
-      'Large-scale event production and audience engagement',
+      'Largescale event production and audience engagement',
     ],
     partners: ['Wave Beach', 'Wakanow'],
     stats: [
@@ -135,7 +135,7 @@ export const PROJECTS = [
       'International artist and DJ promotions',
       'Media and press coordination',
       'Club and venue partnerships',
-      'Cross-border entertainment collaborations',
+      'Cross border entertainment collaborations',
     ],
     partners: [],
     stats: [
@@ -183,13 +183,13 @@ export const PROJECTS = [
      mainly for past events where the photos are the proof of the night
    - description: longer copy for the detail page; null falls back to blurb
    - price: display string e.g. "From £15", or null to hide
-   - endDate: ISO date of the final night for multi-date runs. Omit for
-     single-night events. Upcoming/Past filtering uses endDate when present
+   - endDate: ISO date of the final night for multi date runs. Omit for
+     singlenight events. Upcoming/Past filtering uses endDate when present
      so a run stays Upcoming until the last night has passed.
   - socialUrl: link to the announcement post. Optional; renders a
      secondary link, not a ticket button. null hides it.
    - ctaLabel: optional override for the ticket button text (default
-     "Get Tickets"), e.g. "RSVP" for free/guest-list events. Only used
+     "Get Tickets"), e.g. "RSVP" for free/guestlist events. Only used
      when ticketUrl is set.
    --------------------------------------------------------------------- */
 export const EVENTS = [
@@ -209,7 +209,7 @@ export const EVENTS = [
     blurb:
       'DJ TAI brings his London open format sound to Lagos across two nights, Friday at the Marriott and Sunday at Bheerhugz Café Chevron.',
     description:
-      "DJ TAI is a London based open format DJ whose sets move between future beats, Afrobeats, Afro house, Amapiano, Hip-Hop, R&B and dancehall. He plays two Lagos dates: Friday 21 August at the Marriott from 10pm, and Sunday 23 August at Bheerhugz Café Chevron from 4pm. Same range across both, pitched late for the Friday and for a daytime crowd on the Sunday. Powered by D'Flamz, supported by Marriott and Bheerhugz Café.",
+      "DJ TAI is a London based open format DJ whose sets move between future beats, Afrobeats, Afro house, Amapiano, Hiphop, R&B and dancehall. He plays two Lagos dates: Friday 21 August at the Marriott from 10pm, and Sunday 23 August at Bheerhugz Café Chevron from 4pm. Same range across both, pitched late for the Friday and for a daytime crowd on the Sunday. Powered by D'Flamz, supported by Marriott and Bheerhugz Café.",
     price: null,
     ticketUrl: null,
     sponsored: false,
@@ -371,7 +371,7 @@ export const EVENTS = [
     gallery: [],
     tags: ['Forest Edition', 'House', 'All Night'],
     blurb:
-      "Vibelab's first event takes twelve hours of non-stop music outdoors into a North London forest. DJ Kiss and Nekka Dex are on the lineup.",
+      "Vibelab's first event takes twelve hours of nonstop music outdoors into a North London forest. DJ Kiss and Nekka Dex are on the lineup.",
     description:
       "Vibelab's first ever event runs from 10pm on Saturday 5 September through to 10am, twelve hours of continuous music at an outdoor North London location announced on the day. DJ Kiss and Nekka Dex both play, alongside a wider lineup including Ain't That Patchie, Afrocentric, Clipper, David Charles, Gappy Ryder, Joel S, Kenny Hypa, Marcus Mae, Married2House and Shotime. Free entry.",
     price: 'Free',
@@ -380,7 +380,7 @@ export const EVENTS = [
   },
   {
     slug: 'ocean11-independence-launch',
-    title: 'Ocean 11 Launch — Nigerian Independence',
+    title: 'Ocean 11 Launch Nigerian Independence',
     date: '2026-10-03',
     time: '10:00 PM',
     venue: 'Tunnel Vision Club & Lounge, 37 Jewry Street',
@@ -393,9 +393,9 @@ export const EVENTS = [
     // lineup: ['Homdiggy', 'Fire DJ Flammzy'],
     tags: ['Independence', 'Afrobeats', 'Amapiano', 'London'],
     blurb:
-      'The official launch of Ocean 11, on Nigerian Independence weekend, with guest DJs Homdiggy. Free entry with guest-list registration.',
+      'The official launch of Ocean 11, on Nigerian Independence weekend, with guest DJs Homdiggy. Free entry with guestlist registration.',
     description:
-      'Ocean 11 launches on Saturday 3 October at Tunnel Vision Club & Lounge, 37 Jewry Street, for a Nigerian Independence night with guest DJs across Afrobeats, Amapiano, Hip-Hop, R&B and more, from 10pm. Free entry with guest-list registration; last entry 1am.',
+      'Ocean 11 launches on Saturday 3 October at Tunnel Vision Club & Lounge, 37 Jewry Street, for a Nigerian Independence night with guest DJs across Afrobeats, Amapiano, Hiphop, R&B and more, from 10pm. Free entry with guestlist registration; last entry 1am.',
     price: 'Free with guest list',
     ticketUrl: 'https://luma.com/xuniqtwo?utm_source=ocean11',
     ctaLabel: 'RSVP',
@@ -416,7 +416,7 @@ export const EVENTS = [
     blurb:
       'DJ Moniz holds his After IX residency at Chargal Mayfair, with special guest DJ Pioneer.',
     description:
-      'So Funked presents Pioneer in the House at After IX, Chargal Mayfair, on the lower level at 11 Berkeley Street. Resident DJ Moniz is joined by special guest DJ Pioneer from 9pm till late. VIP tables, priority entry and birthday shout-outs available.',
+      'So Funked presents Pioneer in the House at After IX, Chargal Mayfair, on the lower level at 11 Berkeley Street. Resident DJ Moniz is joined by special guest DJ Pioneer from 9pm till late. VIP tables, priority entry and birthday shoutouts available.',
     price: null,
     ticketUrl:
       'https://motickets.co.uk/details/so-funked-presents-pioneer-in-the-house',
@@ -517,16 +517,16 @@ export const EVENTS = [
     gallery: [],
     tags: [
       'Afrohouse',
-      '3-Step',
+      '3 Step',
       'Gqom',
       'House',
       'Amapiano',
       "Sponsored by D'Flamz",
     ],
     blurb:
-      "Scandamile Mercury hosts ParteeAnimalz: Jungle Fever in Lagos with DJ Soul-Fiyah and DJ Lemmy. Sponsored by D'Flamz.",
+      "Scandamile Mercury hosts ParteeAnimalz: Jungle Fever in Lagos with DJ SoulFiyah and DJ Lemmy. Sponsored by D'Flamz.",
     description:
-      'SCANDAMILE MERCURY PRESENTS - PARTEE ANIMALZ JUNGLE FEVER. Deep in the wild, something is stirring. Answer the call. Leave the ordinary behind and step into a night where instinct takes over and rhythm runs free. A gathering of untamed energy, wild creatures and nocturnal spirits. No rules, just pure animal instinct. The jungle is calling. Will you answer? Secure your place in the wild. RSVP NOW.',
+      'SCANDAMILE MERCURY PRESENTS PARTEE ANIMALZ JUNGLE FEVER. Deep in the wild, something is stirring. Answer the call. Leave the ordinary behind and step into a night where instinct takes over and rhythm runs free. A gathering of untamed energy, wild creatures and nocturnal spirits. No rules, just pure animal instinct. The jungle is calling. Will you answer? Secure your place in the wild. RSVP NOW.',
     price: null,
     // ticketUrl: 'https://junglefever2026.netlify.app', // '/rsvp/jungle-fever-2026/', // swap for https://junglefever.dflamz.com once the domain is live
     ctaLabel: 'RSVP',
@@ -559,43 +559,63 @@ export const EVENTS = [
     title: 'GOGAGA FEST',
     date: '2026-12-08',
     time: '10:00 PM',
-    venue: 'More Time Exclusive Garden & Resort, Okito, Ajegunle, Olodi-Apapa',
+    venue: 'More Time Exclusive Garden & Resort, Okito, Ajegunle, Olodi Apapa',
     city: 'Lagos, Nigeria',
     dj: 'gaga',
     img: 'evGoGagaFest',
     gallery: [],
     lineup: [],
-    tags: ['Afrobeats', 'Amapiano', 'Hip-Hop', 'Festival', 'Lagos'],
+    tags: ['Afrobeats', 'Amapiano', 'Hiphop', 'Festival', 'Lagos'],
     blurb:
-      'GOGAGA FEST brings Afrobeats, Amapiano and Hip-Hop to More Time Exclusive Resort in Apapa, with guest DJs and an entry-free night.',
+      'GOGAGA FEST brings Afrobeats, Amapiano and Hiphop to More Time Exclusive Resort in Apapa, with guest DJs and a free entry night.',
     description:
-      "GOGAGA FEST X More Time Exclusive Resort presents an Afrobeats, Amapiano and Hip-Hop night on Tuesday 8 December 2026 from 10PM WAT at More Time Exclusive Garden & Resort, 1/3 Okito Street by Mosque Bustop, Oregie, Ajegunle, Apapa, Lagos. Hosted by Rukky's Imagination, with guest DJs Kaybee, DJ Fabulous and DJ Strange. Entry is free and reservations are highly recommended. Reservations: WhatsApp 09048938293, 07032863568 or 07040793870.",
+      "GOGAGA FEST X More Time Exclusive Resort presents an Afrobeats, Amapiano and Hiphop night on Tuesday 8 December 2026 from 10PM WAT at More Time Exclusive Garden & Resort, 1/3 Okito Street by Mosque Bustop, Oregie, Ajegunle, Apapa, Lagos. Hosted by Rukky's Imagination, with guest DJs Kaybee, DJ Fabulous and DJ Strange. Entry is free and reservations are highly recommended. Reservations: WhatsApp 09048938293, 07032863568 or 07040793870.",
     price: 'Free',
     ticketUrl: 'https://wa.me/2349048938293',
     ctaLabel: 'Enquiries & Reservations',
     sponsored: false,
   },
-  // {
-  //   slug: 'floating-club-venmak-2026',
-  //   title: 'Floating Club: Afro House with Venmak',
-  //   date: '2026-11-28',
-  //   time: '9:00 PM',
-  //   venue: 'Wings Office Complex, 17A Ozumba Mbadiwe Ave, Victoria Island',
-  //   city: 'Lagos, Nigeria',
-  //   dj: 'venmak',
-  //   img: 'evFloatingClub',
-  //   gallery: [],
-  //   lineup: [],
-  //   tags: ['Afro House', 'Boat Party', 'Lagos', 'Laygos Watercrafts'],
-  //   blurb:
-  //     'Venmak takes the sound out on the water for Floating Club, an Afro House night on a Laygos Watercrafts boat in Victoria Island.',
-  //   description:
-  //     'Floating Club presents Afro House with Venmak on Saturday 28 November 2026, 9PM to 1AM, from Wings Office Complex, 17A Ozumba Mbadiwe Avenue, Victoria Island, Lagos. Organised by Laygos Watercrafts. Boarding pass is ₦50K, and bringing your crew lowers the cost per head. Reservations: 0704 907 0759. Terms and conditions apply.',
-  //   price: '₦50K boarding pass',
-  //   ticketUrl: 'https://www.laygoswatercrafts.com/events/the-floating-clubnov28',
-  //   ctaLabel: 'Book a Boarding Pass',
-  //   sponsored: false,
-  // },
+  {
+    slug: 'jafix-the-first-rave',
+    title: "The First Rave: New Year's Day Special",
+    date: '2027-01-01',
+    time: '8:00 PM',
+    venue: 'Jafix Restaurant & Lounge, 40–42 Norwich Road',
+    city: 'Ipswich, UK',
+    dj: 'flammzy',
+    img: 'evJafixFirstRave',
+    gallery: [],
+    lineup: [],
+    tags: ['Afrobeats', 'Amapiano', 'R&B', 'Dancehall', 'Ipswich'],
+    blurb:
+      "Fire DJ Flammzy closes out the year's first night at Jafix in Ipswich, with Global Sound from 8PM to 3:30AM on New Year's Day.",
+    description:
+      "The First Rave, a New Year's Day special at Jafix Restaurant & Lounge, 40–42 Norwich Road, Ipswich IP1 2NJ. Friday 1 January 2027, 8PM to 3:30AM. Music policy by DJ Fire Flammzy (Global Sound): Afrobeats, Amapiano, R&B and Dancehall. Table bookings: 07777 347553.",
+    price: null,
+    ticketUrl: 'tel:+447777347553',
+    ctaLabel: 'Book a Table',
+    sponsored: false,
+  },
+  {
+    slug: 'global-sound-nye-2026',
+    title: "Global Sound: New Year's Eve",
+    date: '2026-12-31',
+    time: '9:00 PM',
+    venue: 'Tottenham Court Road',
+    city: 'London, UK',
+    dj: 'flammzy',
+    img: 'evGlobalSoundNye',
+    gallery: [],
+    lineup: [],
+    tags: ['Global Sound', 'Nightlife', "New Year's Eve", '18+'],
+    blurb:
+      "Global Sound rings in New Year's Eve in London with Fire DJ, 9PM to 4AM on Tottenham Court Road.",
+    description:
+      "Global Sound presents New Year's Eve with Fire DJ on Thursday 31 December 2026, 9PM to 4AM, on Tottenham Court Road, London. One DJ, one continuous journey through global music. Rated 18.",
+    price: null,
+    ticketUrl: null,
+    sponsored: false,
+  },
 ];
 
 /* Filter labels for the Events page */

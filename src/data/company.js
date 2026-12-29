@@ -5,7 +5,7 @@ const ADULT_ROSTER_COUNT = ROSTER.filter((dj) => !dj.young).length;
 export const MARQUEE = [
   'Spreading Music Like Wild Fire',
   'Book The Right DJ, Direct, No Middlemen',
-  'Afrobeats · Amapiano · Afro House · EDM · Hip-Hop',
+  'Afrobeats · Amapiano · Afro House · EDM · Hiphop',
   'Lagos · London · Nairobi · Toronto · New York',
   'Venues · Festivals · Brands · Private Events',
 ];
@@ -137,7 +137,7 @@ export const PK_FACTS = [
   ['Roster', `${ADULT_ROSTER_COUNT} DJs on the books, one flat booking hub`],
   [
     'Genres',
-    'Afrobeats · Amapiano · Afro House · House · EDM · Hip-Hop, Global Sound · Old School · Pop · Dancehall · Reggae · R&B · Soul · Electronic · Dub',
+    'Afrobeats · Amapiano · Afro House · House · EDM · Hiphop, Global Sound · Old School · Pop · Dancehall · Reggae · R&B · Soul · Electronic · Dub',
   ],
   [
     'Event types',
