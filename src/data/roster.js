@@ -439,15 +439,7 @@ export const ROSTER = [
     ],
     profile: true,
   },
-  {
-    slug: 'moqe',
-    name: 'MOQE',
-    img: 'moqe',
-    mono: 'MQ',
-    role: 'Afrobeats · Gqom · Amapiano · Dancehall · Hip-Hop',
-    tags: ['Afrobeats', 'Gqom', 'Amapiano', 'Dancehall', 'Hip-Hop'],
-    profile: true,
-  },
+  
   // {
   //   slug: 'rizz',
   //   name: 'DJ Rizz',
@@ -727,7 +719,15 @@ export const ROSTER = [
     tags: ['Open Format', 'Multi Genre'],
     profile: true,
   },
-
+  {
+    slug: 'moqe',
+    name: 'MOQE',
+    img: 'moqe',
+    mono: 'MQ',
+    role: 'Afrobeats · Gqom · Amapiano · Dancehall · Hip-Hop',
+    tags: ['Afrobeats', 'Gqom', 'Amapiano', 'Dancehall', 'Hip-Hop'],
+    profile: true,
+  },
   {
     slug: 'kaka',
     name: 'Kaka',
